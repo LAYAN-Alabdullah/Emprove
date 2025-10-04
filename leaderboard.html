@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EMPROVE - لوحة الصدارة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet"/>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Cairo', sans-serif;
+    }
+    body {
+      margin: 0;
+      background-color: #1a1336;
+      color: white;
+    }
+    header {
+      background-color: #2e1f57;
+      padding: 20px;
+      display: flex;
+      flex-direction: row-reverse;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 24px;
+      color: #f2c847;
+      font-weight: bold;
+    }
+    nav a {
+      color: #f2c847;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #f2c847;
+    }
+    table {
+      width: 90%;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background-color: #32245c;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 15px;
+      text-align: center;
+    }
+    thead {
+      background-color: #2b2048;
+    }
+    tbody tr:nth-child(odd) {
+      background-color: #3a2a60;
+    }
+    tbody tr:nth-child(even) {
+      background-color: #4a3a70;
+    }
+    .medal {
+      font-size: 20px;
+    }
+    footer {
+      background-color: #2b2048;
+      color: #ccc;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">EMPROVE</div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="employeeprofile.html">ملفي</a>
+      <a href="plan.html">الخطة التطويرية</a>
+      <a href="leaderboard.html">الصدارة</a>
+      <a href="hr.html">الإدارة</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>لوحة الصدارة</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>الترتيب</th>
+          <th>الاسم</th>
+          <th>عدد الأوسمة</th>
+          <th>الدورات المكتملة</th>
+          <th>نسبة التقدم</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="medal">🥇</td>
+          <td>لبنى محمد</td>
+          <td>6</td>
+          <td>8</td>
+          <td>95%</td>
+        </tr>
+        <tr>
+          <td class="medal">🥈</td>
+          <td>عنود احمد</td>
+          <td>5</td>
+          <td>7</td>
+          <td>89%</td>
+        </tr>
+        <tr>
+          <td class="medal">🥉</td>
+          <td>جودي العمري</td>
+          <td>4</td>
+          <td>6</td>
+          <td>83%</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>نورة القحطاني</td>
+          <td>3</td>
+          <td>5</td>
+          <td>76%</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>يسرى القحطاني</td>
+          <td>2</td>
+          <td>4</td>
+          <td>70%</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    &copy; 2025 - EMPROVE Prototype by Team 💼
+  </footer>
+</body>
+</html>

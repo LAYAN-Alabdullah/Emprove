@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EMPROVE - لوحة الموارد البشرية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Cairo', sans-serif;
+    }
+    body {
+      margin: 0;
+      background-color: #1a1336;
+      color: white;
+    }
+    header {
+      background-color: #2e1f57;
+      padding: 20px;
+      display: flex;
+      flex-direction: row-reverse;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 24px;
+      color: #f2c847;
+      font-weight: bold;
+    }
+    nav a {
+      color: #f2c847;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 40px 20px;
+    }
+    h1, h2 {
+      color: #f2c847;
+      text-align: center;
+    }
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin: 40px 0;
+    }
+    .stat-card {
+      background-color: #32245c;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      width: 160px;
+    }
+    .stat-card h3 {
+      margin: 0;
+      font-size: 24px;
+    }
+    .stat-card p {
+      margin: 5px 0 0;
+      font-size: 18px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    thead {
+      background-color: #2b2048;
+    }
+    th, td {
+      padding: 15px;
+      text-align: center;
+    }
+    tbody tr {
+      background-color: #3a2a60;
+    }
+    tbody tr:hover {
+      background-color: #4a3a70;
+    }
+    button {
+      padding: 8px 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .view-btn {
+      background-color: #f2c847;
+      color: #1a1336;
+    }
+    .edit-btn {
+      background-color: #5e468c;
+      color: white;
+    }
+    footer {
+      background-color: #2b2048;
+      color: #ccc;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">EMPROVE</div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="employeeprofile.html">ملفي</a>
+      <a href="plan.html">الخطة التطويرية</a>
+      <a href="leaderboard.html">الصدارة</a>
+      <a href="hr.html">الإدارة</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>لوحة الموارد البشرية</h1>
+
+    <section class="stats">
+      <div class="stat-card">
+        <h3>50</h3>
+        <p>عدد الموظفين</p>
+      </div>
+      <div class="stat-card">
+        <h3>85%</h3>
+        <p>إجمالي التقدم</p>
+      </div>
+      <div class="stat-card">
+        <h3>120</h3>
+        <p>مشاريع مكتملة</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>قائمة الموظفين</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>الاسم</th>
+            <th>النسبة</th>
+            <th>إدارة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ليان العبدالله</td>
+            <td>92%</td>
+            <td>
+              <button class="view-btn">عرض</button>
+              <button class="edit-btn">تعديل</button>
+            </td>
+          </tr>
+          <tr>
+            <td>عنود السبيعي</td>
+            <td>80%</td>
+            <td>
+              <button class="view-btn">عرض</button>
+              <button class="edit-btn">تعديل</button>
+            </td>
+          </tr>
+          <tr>
+            <td>جودي الشمري</td>
+            <td>75%</td>
+            <td>
+              <button class="view-btn">عرض</button>
+              <button class="edit-btn">تعديل</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 - EMPROVE Prototype by Team 💼
+  </footer>
+</body>
+</html>
